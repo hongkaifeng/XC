@@ -1,0 +1,53 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- IDE / editor ----
+.idea/
+.vscode/
+*.iml
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs / temp ----
+*.log
+*.spl
+*.synctex.gz
+
+# ---- Model checkpoints & large tensors / data (do NOT commit these) ----
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.h5
+*.npy
+*.npz
+*.pkl
+*.tsv
+*.jsonl
+*.trec
+*.zip
+*.gz
+
+# ---- Data & experiment outputs ----
+data/*
+!data/README.md
+runs/
+outputs/
+checkpoints/
+*.out

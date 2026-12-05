@@ -1,0 +1,73 @@
+链接预测 totalprc: 86.33333333333333, totalmrr: 105.52470238095236, allbatch: 133, average_prc: 0.649123, average_mrr: 0.793419
+链接预测 totalprc: 73.0, totalmrr: 94.30372023809525, allbatch: 133, average_prc: 0.548872, average_mrr: 0.709051
+分类任务 totalprc: 0.5889355742296919, totalmrr: 0.3887643946467476, allbatch: 714
+分类任务 totalprc: 0.5563725490196079, totalmrr: 0.35920979502912204, allbatch: 714
+检索  map: 0.7728  ndcg: 0.8253  recip_rank: 0.7728  recall_10: 0.9333
+检索  map: 0.7728  ndcg: 0.8253  recip_rank: 0.7728  recall_10: 0.9333
+检索  map: 0.7659  ndcg: 0.8190  recip_rank: 0.7659  recall_10: 0.9333
+排序任务 totalprc: 0.7966666666666666, totalmrr: 0.8474823833573835, allbatch: 75
+
+
+排序任务 totalprc: 0.7533333333333333, totalmrr: 0.8215651894401895, allbatch: 75
+
+
+链接预测 totalprc: 53.982142857142854, totalmrr: 59.275595238095235, allbatch: 66, average_prc: 0.817911, average_mrr: 0.898115
+分类任务 totalprc: 0.7207241910631741, totalmrr: 0.547892973316703, allbatch: 649
+检索  map: 0.7903  ndcg: 0.8386  recip_rank: 0.7903  recall_10: 0.9367
+排序任务 totalprc: 0.79, totalmrr: 0.8412698782698782, allbatch: 75
+
+
+链接预测 totalprc: 49.607142857142854, totalmrr: 56.091517857142854, allbatch: 66, average_prc: 0.751623, average_mrr: 0.849871
+链接预测 totalprc: 48.732142857142854, totalmrr: 55.62276785714285, allbatch: 66, average_prc: 0.738366, average_mrr: 0.842769
+链接预测 totalprc: 50.232142857142854, totalmrr: 56.49360119047619, allbatch: 66, average_prc: 0.761093, average_mrr: 0.855964
+链接预测 totalprc: 49.232142857142854, totalmrr: 55.82901785714284, allbatch: 66, average_prc: 0.745942, average_mrr: 0.845894
+链接预测 totalprc: 49.857142857142854, totalmrr: 56.240178571428565, allbatch: 66, average_prc: 0.755411, average_mrr: 0.852124
+链接预测 totalprc: 48.857142857142854, totalmrr: 55.71860119047618, allbatch: 66, average_prc: 0.740260, average_mrr: 0.844221
+链接预测 totalprc: 49.857142857142854, totalmrr: 56.11428571428571, allbatch: 66, average_prc: 0.755411, average_mrr: 0.850216
+链接预测 totalprc: 37.839285714285715, totalmrr: 48.13201530612247, allbatch: 66, average_prc: 0.573323, average_mrr: 0.729273
+链接预测 totalprc: 49.232142857142854, totalmrr: 55.98258928571428, allbatch: 66, average_prc: 0.745942, average_mrr: 0.848221
+链接预测 totalprc: 51.464285714285715, totalmrr: 57.199404761904766, allbatch: 66, average_prc: 0.779762, average_mrr: 0.866658
+链接预测 totalprc: 48.607142857142854, totalmrr: 55.47470238095238, allbatch: 66, average_prc: 0.736472, average_mrr: 0.840526
+链接预测 totalprc: 46.964285714285715, totalmrr: 54.533630952380946, allbatch: 66, average_prc: 0.711580, average_mrr: 0.826267
+链接预测 totalprc: 49.482142857142854, totalmrr: 55.98110119047618, allbatch: 66, average_prc: 0.749729, average_mrr: 0.848199
+链接预测 totalprc: 49.482142857142854, totalmrr: 56.04360119047618, allbatch: 66, average_prc: 0.749729, average_mrr: 0.849145
+链接预测 totalprc: 48.982142857142854, totalmrr: 55.68005952380951, allbatch: 66, average_prc: 0.742154, average_mrr: 0.843637
+链接预测 totalprc: 50.982142857142854, totalmrr: 57.11428571428572, allbatch: 66, average_prc: 0.772457, average_mrr: 0.865368
+分类任务 totalprc: 0.6949152542372882, totalmrr: 0.5142172328613006, allbatch: 649
+链接预测 totalprc: 51.69642857142857, totalmrr: 57.730059523809516, allbatch: 66, average_prc: 0.783279, average_mrr: 0.874698
+分类任务 totalprc: 0.7114791987673343, totalmrr: 0.5271113067723237, allbatch: 649
+检索  map: 0.9545  ndcg: 0.8165  recip_rank: 0.9400  recall_10: 0.2392
+检索  map: 0.9545  ndcg: 0.8165  recip_rank: 0.9400  recall_10: 0.2392
+检索  map: 0.9545  ndcg: 0.8165  recip_rank: 0.9400  recall_10: 0.2392
+检索  map: 0.9782  ndcg: 0.8006  recip_rank: 0.9783  recall_10: 0.2507
+检索  map: 0.9782  ndcg: 0.8006  recip_rank: 0.9783  recall_10: 0.2507
+检索  map: 0.9782  ndcg: 0.8006  recip_rank: 0.9783  recall_10: 0.2507
+检索  map: 0.9782  ndcg: 0.8006  recip_rank: 0.9783  recall_10: 0.2507
+检索 map:0.9782 ndcg:0.8006 recall_10:0.2507
+检索 | map:0.9782 | ndcg:0.8006 | recall_10:0.2507
+检索  map: 0.9785  ndcg: 0.8013  recip_rank: 0.9900  recall_10: 0.2506
+检索  map: 0.7535  ndcg: 0.7664  recip_rank: 0.9605  recall_10: 0.3905
+检索 | map:0.8324 | ndcg:0.8722 | recall_10:0.9700
+检索  map: 0.9643  ndcg: 0.7900  recip_rank: 0.9500  recall_10: 0.2450
+检索 | map:0.9643 | ndcg:0.7900 | recall_10:0.2450
+检索 | map:0.4477 | ndcg:0.5956 | recall_10:0.1888
+检索 | map:0.6971 | ndcg:0.5761 | recall_10:0.4434
+检索 | map:0.4477 | ndcg:0.5956 | recall_10:0.1888
+检索 | map:0.4446 | ndcg:0.5950 | recall_10:0.1867
+检索 | map:0.8324 | ndcg:0.8722 | recall_10:0.9700
+检索  map: 0.2610  ndcg: 0.4146  recip_rank: 0.2610  recall_10: 0.5733
+检索 | map:0.8324 | ndcg:0.8722 | recall_10:0.9700
+链接预测 totalprc: 74.79166666666667, totalmrr: 96.52901785714286, allbatch: 133, average_prc: 0.562343, average_mrr: 0.725782
+检索  map: 0.2610  ndcg: 0.4146  recip_rank: 0.2610  recall_10: 0.5733
+链接预测 totalprc: 49.714285714285715, totalmrr: 56.47916666666666, allbatch: 66, average_prc: 0.753247, average_mrr: 0.855745
+链接预测 totalprc: 50.857142857142854, totalmrr: 57.26532738095238, allbatch: 66, average_prc: 0.770563, average_mrr: 0.867656
+链接预测 totalprc: 50.214285714285715, totalmrr: 56.52708333333332, allbatch: 66, average_prc: 0.760823, average_mrr: 0.856471
+链接预测 totalprc: 50.357142857142854, totalmrr: 57.106696428571425, allbatch: 66, average_prc: 0.762987, average_mrr: 0.865253
+链接预测 totalprc: 50.357142857142854, totalmrr: 57.169196428571425, allbatch: 66, average_prc: 0.762987, average_mrr: 0.866200
+分类任务 totalprc: 0.7238058551617874, totalmrr: 0.5435541859270672, allbatch: 649
+COdincoraALL
+COdincoraALL
+COdincoraALL
+分类任务 totalprc: 0.689522342064715, totalmrr: 0.5141194022549955, allbatch: 649
+分类任务 totalprc: 0.7014637904468413, totalmrr: 0.520786558074694, allbatch: 649
+分类任务 totalprc: 0.6825885978428351, totalmrr: 0.5067001736493263, allbatch: 649

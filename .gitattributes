@@ -1,0 +1,10 @@
+# Normalize text files to LF on commit; mark binaries
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.pt binary
+*.bin binary

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "XC: Efficient Concept-Level Representation Learning with Cross-Document Context Awareness"
+abstract: >-
+  Code for cross-document, relation-aware context modeling built on concept-level
+  language models, including concept compression, semantic context expansion
+  (global clusters, Top-m retrieval, dual gating fusion) and relational concept encoding.
+authors:
+  - family-names: Hong
+    given-names: Kaifeng
+  - family-names: Zhang
+    given-names: Yinglong
+  - family-names: Hong
+    given-names: Xiaoying
+  - family-names: Xia
+    given-names: Xuewen
+  - family-names: Xu
+    given-names: Xing
+year: 2026
+license: MIT
+repository-code: "https://github.com/<your-username>/XC"
+url: "https://github.com/<your-username>/XC"
+keywords:
+  - concept-level language model
+  - cross-document context
+  - text-attributed graph
+  - graph neural network

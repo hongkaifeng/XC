@@ -1,0 +1,22 @@
+# Core dependencies for XC (concept-level cross-document representation learning)
+# Python >= 3.9 recommended. Install with:  pip install -r requirements.txt
+
+torch>=1.13
+transformers>=4.30
+datasets>=2.10
+numpy>=1.23
+scipy>=1.9
+scikit-learn>=1.2
+tqdm>=4.64
+regex>=2022.10
+
+# Graph clustering / retrieval used by the data pipeline and model
+umap-learn>=0.5
+hdbscan>=0.8
+python-igraph>=0.10
+leidenalg>=0.9
+rank-bm25>=0.2
+
+# Optional: sentence-embedding encoders (e.g., all-mpnet-base-v2). The pipeline can also
+# use transformers.AutoModel directly, in which case this is not strictly required.
+# sentence-transformers>=2.2
